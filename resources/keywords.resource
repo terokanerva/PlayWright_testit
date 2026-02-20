@@ -1,5 +1,14 @@
 *** Settings ***
 Library    Browser
+Library    OperatingSystem
+
+*** Variables ***
+${BS_PROJECT}    Robot Browser Workshop
+${BS_BUILD}      RF BrowserStack
+${BS_OS}         Windows
+${BS_OS_VER}     11
+${BS_BROWSER}    chrome
+${BS_BROWSER_VER}    latest
 
 *** Keywords ***
 Open Playwright Site
@@ -35,3 +44,30 @@ Verify Navbar Dropdown Items
     Wait For Elements State    css=.dropdown__menu a.dropdown__link[data-language-prefix="/python/"]    visible    5s
     Wait For Elements State    css=.dropdown__menu a.dropdown__link[data-language-prefix="/java/"]    visible    5s
     Wait For Elements State    css=.dropdown__menu a.dropdown__link[data-language-prefix="/dotnet/"]    visible    5s
+
+Open Playwright Site on BrowserStack
+    # Luetaan tunnukset ENV:stä
+    ${bs_user}=    Get Environment Variable    BROWSERSTACK_USERNAME
+    ${bs_key}=     Get Environment Variable    BROWSERSTACK_ACCESS_KEY
+    Run Keyword If    '${bs_user}' == '' or '${bs_key}' == ''    Fail
+    ...    Missing BrowserStack creds. Set BROWSERSTACK_USERNAME and BROWSERSTACK_ACCESS_KEY.
+
+    # Rakennetaan caps (BrowserStack Playwright -capabilities)
+    &{caps}=    Create Dictionary
+    ...    os=${BS_OS}
+    ...    os_version=${BS_OS_VER}
+    ...    browser=${BS_BROWSER}
+    ...    browser_version=${BS_BROWSER_VER}
+    ...    project=${BS_PROJECT}
+    ...    build=${BS_BUILD}
+    ...    name=${SUITE NAME}
+    ...    browserstack.username=${bs_user}
+    ...    browserstack.accessKey=${bs_key}
+
+    # Encode caps -> wsEndpoint ja yhdistä BrowserStackiin
+    ${bs_encoded_caps}=    Evaluate    urllib.parse.quote(json.dumps($caps))    modules=json,urllib.parse
+    Connect To Browser     wss://cdp.browserstack.com/playwright?caps=${bs_encoded_caps}
+
+    # Tee normaali Browser-kirjaston konteksti & sivu
+    New Context
+    New Page    https://playwright.dev/

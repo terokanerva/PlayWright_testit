@@ -1,6 +1,7 @@
 *** Settings ***
 Resource    ../resources/keywords.resource
-Suite Setup    Open Playwright Site
+# Suite Setup    Open Playwright Site
+Suite Setup    Open Playwright Site On BrowserStack
 Suite Teardown    Close Browser
 
 Test Setup    Go To    url=https://playwright.dev/
