@@ -1,0 +1,124 @@
+{"level":30,"time":"2026-02-18T09:25:12.031Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Listening on 127.0.0.1:55030"}
+{"level":30,"time":"2026-02-18T09:25:12.245Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method connectToBrowser"}
+{"level":30,"time":"2026-02-18T09:25:12.246Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Connecting to browser: chromium at wss://cdp.browserstack.com/playwright?caps=%7B%22os%22%3A%20%22Windows%22%2C%20%22os_version%22%3A%20%2211%22%2C%20%22browser%22%3A%20%22chrome%22%2C%20%22browser_version%22%3A%20%22latest%22%2C%20%22project%22%3A%20%22Robot%20Browser%20Workshop%22%2C%20%22build%22%3A%20%22RF%20BrowserStack%22%2C%20%22name%22%3A%20%22Playwright%20Site%20Smoke%22%2C%20%22browserstack.username%22%3A%20%22terokanerva_XTYiu6%22%2C%20%22browserstack.accessKey%22%3A%20%223ZxdQfGDGi4prJ3GeV2j%22%7D via WebSocket"}
+{"level":30,"time":"2026-02-18T09:25:32.456Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Adding browser to stack: chromium, version: 145.0.7632.46"}
+{"level":30,"time":"2026-02-18T09:25:32.456Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-02-18T09:25:32.456Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method connectToBrowser"}
+{"level":30,"time":"2026-02-18T09:25:32.466Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-02-18T09:25:32.466Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-02-18T09:25:32.466Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cd723d28e29f0ead796945ab2901c321\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=deda7311-8ccd-4b97-9f98-68423936cfe6\"}"}
+{"level":30,"time":"2026-02-18T09:25:32.466Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Trace file: "}
+{"level":30,"time":"2026-02-18T09:25:32.562Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Setting default timeout for context context=82593a0c-96b1-4656-b4d6-a95c2f3a6141 to 10000"}
+{"level":30,"time":"2026-02-18T09:25:32.562Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Changed active context: context=82593a0c-96b1-4656-b4d6-a95c2f3a6141"}
+{"level":30,"time":"2026-02-18T09:25:32.562Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method newContext"}
+{"level":30,"time":"2026-02-18T09:25:32.567Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-02-18T09:25:32.567Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cd723d28e29f0ead796945ab2901c321\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=82593a0c-96b1-4656-b4d6-a95c2f3a6141\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@241fd5fe33c071b905202275d4243fac\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=deda7311-8ccd-4b97-9f98-68423936cfe6\"}"}
+{"level":30,"time":"2026-02-18T09:25:33.109Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Video path: undefined"}
+{"level":30,"time":"2026-02-18T09:25:33.109Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Changed active page"}
+{"level":30,"time":"2026-02-18T09:25:33.755Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method newPage"}
+{"level":30,"time":"2026-02-18T09:25:33.759Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:33.847Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:33.850Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:34.307Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:34.311Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:34.311Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with h1 in page."}
+{"level":30,"time":"2026-02-18T09:25:34.421Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:34.427Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getText"}
+{"level":30,"time":"2026-02-18T09:25:34.427Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with h1 in page."}
+{"level":30,"time":"2026-02-18T09:25:34.701Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Retrieved text for element h1 containing Playwright enables reliable end-to-end testing for modern web apps."}
+{"level":30,"time":"2026-02-18T09:25:34.702Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getText"}
+{"level":30,"time":"2026-02-18T09:25:34.708Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-02-18T09:25:34.708Z","pid":22200,"hostname":"DESKTOP-ED36N01","Take screenshot with options: ":{"path":"D:\\RobotProjects\\robot-tests\\browser_workshop\\tests\\browser\\screenshot\\robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-02-18T09:25:35.009Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-02-18T09:25:35.015Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:35.072Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:35.075Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:35.127Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:35.130Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:35.362Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:35.366Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method click"}
+{"level":30,"time":"2026-02-18T09:25:35.366Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with role=link[name=\"Get started\"] in page."}
+{"level":30,"time":"2026-02-18T09:25:35.862Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method click"}
+{"level":30,"time":"2026-02-18T09:25:35.883Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:35.883Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=h2#installing-playwright in page."}
+{"level":30,"time":"2026-02-18T09:25:35.943Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:35.947Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getText"}
+{"level":30,"time":"2026-02-18T09:25:35.947Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=h2#installing-playwright in page."}
+{"level":30,"time":"2026-02-18T09:25:36.189Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Retrieved text for element css=h2#installing-playwright containing Installing Playwright​"}
+{"level":30,"time":"2026-02-18T09:25:36.189Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getText"}
+{"level":30,"time":"2026-02-18T09:25:36.211Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-02-18T09:25:36.211Z","pid":22200,"hostname":"DESKTOP-ED36N01","Take screenshot with options: ":{"path":"D:\\RobotProjects\\robot-tests\\browser_workshop\\tests\\browser\\screenshot\\robotframework-browser-screenshot-2.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-02-18T09:25:36.437Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-02-18T09:25:36.444Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:36.498Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:36.502Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:36.582Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:36.586Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:36.754Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:36.760Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:36.760Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=.dropdown__menu in page."}
+{"level":30,"time":"2026-02-18T09:25:36.910Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:36.917Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:36.973Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:36.978Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:37.037Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:37.041Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:37.194Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:37.197Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method hover"}
+{"level":30,"time":"2026-02-18T09:25:37.198Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=.navbar__item.dropdown.dropdown--hoverable in page."}
+{"level":30,"time":"2026-02-18T09:25:37.386Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method hover"}
+{"level":30,"time":"2026-02-18T09:25:37.389Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.389Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=.dropdown__menu in page."}
+{"level":30,"time":"2026-02-18T09:25:37.449Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.453Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.453Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with role=link[name=\"Node.js\"] in page."}
+{"level":30,"time":"2026-02-18T09:25:37.526Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.530Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.531Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=.dropdown__menu a.dropdown__link[data-language-prefix=\"/python/\"] in page."}
+{"level":30,"time":"2026-02-18T09:25:37.589Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.593Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.593Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=.dropdown__menu a.dropdown__link[data-language-prefix=\"/java/\"] in page."}
+{"level":30,"time":"2026-02-18T09:25:37.650Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.655Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.655Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with css=.dropdown__menu a.dropdown__link[data-language-prefix=\"/dotnet/\"] in page."}
+{"level":30,"time":"2026-02-18T09:25:37.708Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-02-18T09:25:37.715Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:37.768Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:37.772Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:37.824Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:37.828Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:38.019Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:38.024Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:38.367Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method goTo"}
+{"level":30,"time":"2026-02-18T09:25:38.370Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2026-02-18T09:25:38.370Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"timeout: 10000000 state: load"}
+{"level":30,"time":"2026-02-18T09:25:38.372Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2026-02-18T09:25:38.376Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getText"}
+{"level":30,"time":"2026-02-18T09:25:38.376Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Strict mode is enabled, find Locator with h1 in page."}
+{"level":30,"time":"2026-02-18T09:25:38.703Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Retrieved text for element h1 containing Welcome"}
+{"level":30,"time":"2026-02-18T09:25:38.703Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getText"}
+{"level":30,"time":"2026-02-18T09:25:38.711Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-02-18T09:25:38.711Z","pid":22200,"hostname":"DESKTOP-ED36N01","Take screenshot with options: ":{"path":"D:\\RobotProjects\\robot-tests\\browser_workshop\\tests\\browser\\screenshot\\robotframework-browser-screenshot-3.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-02-18T09:25:38.879Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-02-18T09:25:38.884Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:38.941Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:38.945Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-02-18T09:25:39.078Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Removed page=60e94299-a9e2-4f7a-ac70-01970ba5d516 from context=82593a0c-96b1-4656-b4d6-a95c2f3a6141 page stack"}
+{"level":30,"time":"2026-02-18T09:25:39.080Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13622:59)
+    at PlaywrightServer.setTimeout (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13873:57)
+    at Object.onReceiveHalfClose (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\terok\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:520:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+=============================================================
+{"level":30,"time":"2026-02-18T09:25:39.085Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:39.085Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-02-18T09:25:39.191Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-02-18T09:25:39.192Z","pid":22200,"hostname":"DESKTOP-ED36N01","msg":"End of node method closeAllBrowsers"}
